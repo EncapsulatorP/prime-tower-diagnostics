@@ -10,7 +10,7 @@ This repository is a numerical notebook in script form. Its scope is limited and
 - use tower maps, cocycles, and a Borwein-like integral as drift diagnostics,
 - record the places where the construction may fail or become biased.
 
-It is not a proof repository. Most of what is here should be read as a sequence of controlled experiments, with a few sharper heuristic claims collected in [Lemma.md](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/Lemma.md:1) and the execution status summarized in [results.md](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/results.md:1).
+It is not a proof repository. Most of what is here should be read as a sequence of controlled experiments, with a few sharper heuristic claims collected in [Lemma.md](Lemma.md) and the execution status summarized in [results.md](results.md).
 
 ## Central Object: A Ranked Prime-Power Tower
 
@@ -69,11 +69,11 @@ The prime-dependence scripts do not prove a theorem about all primes. They ask n
 - can random subsets reproduce the observed cross-prime dependence?
 - after residue matching, is there still a gap-linked effect tied to prime spacing?
 
-The current run summary in [results.md](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/results.md:47) indicates that the prime-indexed subsequence does retain extra dependence beyond a naive random control, and that part of the effect survives a residue-matched control. That should be read as evidence for structure, not as a finished classification.
+The current run summary in [results.md](results.md) indicates that the prime-indexed subsequence does retain extra dependence beyond a naive random control, and that part of the effect survives a residue-matched control. That should be read as evidence for structure, not as a finished classification.
 
 ## Borwein-Like Integration as a Drift Diagnostic
 
-The script [scripts/borwein_integral_logistic_6.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/borwein_integral_logistic_6.py:1) builds a ladder of scales
+The script [scripts/borwein_integral_logistic_6.py](scripts/borwein_integral_logistic_6.py) builds a ladder of scales
 
 ```text
 {2, 3}
@@ -109,7 +109,7 @@ The current run reports the largest c10 jump at `L3 -> L4`, which is consistent 
 
 The most important caveat in the whole project is the cocycle split.
 
-The picture in `spinor_split.png` and the argument in [Lemma.md](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/Lemma.md:1) both point in the same direction:
+The picture in `spinor_split.png` and the argument in [Lemma.md](Lemma.md) both point in the same direction:
 
 - the additive realization of `6` and the multiplicative realization of `6` share the same base orbit support,
 - but the multiplicative path appears to accumulate larger log-expansion on average,
@@ -129,7 +129,7 @@ That is why the right panel in `spinor_split.png` is important. The histogram sh
 
 ## Relation to the Lemma
 
-[Lemma.md](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/Lemma.md:1) states the intended sign claim:
+[Lemma.md](Lemma.md) states the intended sign claim:
 
 ```text
 λ_mul > λ_add
@@ -150,7 +150,7 @@ So the repository’s position is not “the prime tower theorem is proved.” I
 
 ## Why `π` Looks Special in the Tower Plots
 
-The tower maps in [scripts/tower_maps.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/tower_maps.py:1) compare several bases under
+The tower maps in [scripts/tower_maps.py](scripts/tower_maps.py) compare several bases under
 
 ```text
 T(y) = frac(b^y)
@@ -206,14 +206,14 @@ we do not overclaim:
 
 ## Repository Map
 
-- [scripts/prime_index_dependence_test.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/prime_index_dependence_test.py:1): prime-indexed dependence versus random and residue-matched controls.
-- [scripts/5_copula_test.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/5_copula_test.py:1): small copula / tail-dependence tests on valuation pairs.
-- [scripts/bonferroni_failed_readressing.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/bonferroni_failed_readressing.py:1): scan across prime pairs, sizes, and tail levels.
-- [scripts/borwein_integral_logistic_6.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/borwein_integral_logistic_6.py:1): Borwein-like drift diagnostic for the `6`-scale ladder.
-- [scripts/spinor_split_plot.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/spinor_split_plot.py:1): the additive versus multiplicative Lyapunov split visualization.
-- [scripts/spinor_cocycles.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/spinor_cocycles.py:1): Newton / Collatz-like / Pisot-like cocycle comparison.
-- [scripts/tower_maps.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/tower_maps.py:1): pure positional and Gauss-like tower maps, including `π`, `sqrt(2)`, and the Liouville constant.
-- [scripts/cf_recurrence.py](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/scripts/cf_recurrence.py:1): continued-fraction recurrence plots for `sqrt(2)`, `e`, and `π`.
+- [scripts/prime_index_dependence_test.py](scripts/prime_index_dependence_test.py): prime-indexed dependence versus random and residue-matched controls.
+- [scripts/5_copula_test.py](scripts/5_copula_test.py): small copula / tail-dependence tests on valuation pairs.
+- [scripts/bonferroni_failed_readressing.py](scripts/bonferroni_failed_readressing.py): scan across prime pairs, sizes, and tail levels.
+- [scripts/borwein_integral_logistic_6.py](scripts/borwein_integral_logistic_6.py): Borwein-like drift diagnostic for the `6`-scale ladder.
+- [scripts/spinor_split_plot.py](scripts/spinor_split_plot.py): the additive versus multiplicative Lyapunov split visualization.
+- [scripts/spinor_cocycles.py](scripts/spinor_cocycles.py): Newton / Collatz-like / Pisot-like cocycle comparison.
+- [scripts/tower_maps.py](scripts/tower_maps.py): pure positional and Gauss-like tower maps, including `π`, `sqrt(2)`, and the Liouville constant.
+- [scripts/cf_recurrence.py](scripts/cf_recurrence.py): continued-fraction recurrence plots for `sqrt(2)`, `e`, and `π`.
 
 ## Running the Scripts
 
@@ -231,4 +231,4 @@ python3 scripts/5_copula_test.py
 python3 scripts/bonferroni_failed_readressing.py
 ```
 
-Generated outputs and verification logs are summarized in [results.md](/mnt/c/Users/inger/Downloads/logistic_collatz_pisot_newton_spinors/results.md:1) with GPT and Claude tools support.
+Generated outputs and verification logs are summarized in [results.md](results.md) with GPT and Claude tools support.
